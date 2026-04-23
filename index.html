@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Math Quiz App</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="app">
+        <!-- Homepage -->
+        <div id="homepage" class="page active">
+            <h1>Math Quiz App</h1>
+            <p>Test your understanding of math topics!</p>
+            <input type="text" id="student-name" placeholder="Enter your name" required>
+            <button id="start-quiz">Start Quiz</button>
+        </div>
+
+        <!-- Quiz Page -->
+        <div id="quiz-page" class="page">
+            <h2 id="quiz-title">Quiz: Percentages</h2>
+            <div id="question-container">
+                <p id="question-text"></p>
+                <div id="options">
+                    <button class="option-btn" data-option="A"></button>
+                    <button class="option-btn" data-option="B"></button>
+                    <button class="option-btn" data-option="C"></button>
+                    <button class="option-btn" data-option="D"></button>
+                </div>
+            </div>
+            <button id="next-btn" style="display:none;">Next</button>
+            <button id="submit-quiz" style="display:none;">Submit Quiz</button>
+        </div>
+
+        <!-- Result Page -->
+        <div id="result-page" class="page">
+            <h2>Quiz Results</h2>
+            <p id="score-display"></p>
+            <div id="corrections"></div>
+            <button id="restart-quiz">Take Another Quiz</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
